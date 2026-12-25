@@ -82,6 +82,7 @@ Place images in `public/images/` and reference as `/images/filename.jpg`.
 | `src/pages/about.astro`           | About page                                                                          |
 | `src/plugins/`                    | Custom remark/rehype plugins                                                        |
 | `public/_redirects`               | Cloudflare Pages URL redirects                                                      |
+| `public/.well-known/gpc.json`     | GPC support claim — revisit if adding ads or third-party tracking                   |
 | `public/images/`                  | Static images                                                                       |
 | `.github/workflows/`              | CI, security scanning, and supply-chain workflows (see CI Workflows table)          |
 | `.github/dependabot.yml`          | Auto-updates: npm (minor + patch, grouped) + github-actions (SHA-pinned) to develop |
